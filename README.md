@@ -27,7 +27,7 @@
 ## **🛠️ Installation & Setup**
 
 1. **Clone the Repo**  
-   git clone \[https://github.com/your-username/rust-web-fuzzer.git\](https://github.com/your-username/rust-web-fuzzer.git)  
+   git clone \[https://github.com/mart-anthony-stark/rust-web-fuzzer.git\](https://github.com/your-username/rust-web-fuzzer.git)  
    cd rust-web-fuzzer
 
 2. **Build**  
